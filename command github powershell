@@ -1,0 +1,290 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\DELL> cd J:\PROJET ENCHERES AVEC GRAPHIQUE\ENCHERES.SN
+Set-Location : A positional parameter cannot be found that accepts argument 'ENCHERES'.
+At line:1 char:1
++ cd J:\PROJET ENCHERES AVEC GRAPHIQUE\ENCHERES.SN
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Set-Location], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+
+PS C:\Users\DELL> cd C:\Users\DELL\ENCHERES.SN
+PS C:\Users\DELL\ENCHERES.SN> git init
+Initialized empty Git repository in C:/Users/DELL/ENCHERES.SN/.git/
+PS C:\Users\DELL\ENCHERES.SN> git add
+Nothing specified, nothing added.
+hint: Maybe you wanted to say 'git add .'?
+hint: Disable this message with "git config advice.addEmptyPathspec false"
+PS C:\Users\DELL\ENCHERES.SN> git add git commit -m
+error: unknown switch `m'
+usage: git add [<options>] [--] <pathspec>...
+
+    -n, --[no-]dry-run    dry run
+    -v, --[no-]verbose    be verbose
+
+    -i, --[no-]interactive
+                          interactive picking
+    -p, --[no-]patch      select hunks interactively
+    -e, --[no-]edit       edit current diff and apply
+    -f, --[no-]force      allow adding otherwise ignored files
+    -u, --[no-]update     update tracked files
+    --[no-]renormalize    renormalize EOL of tracked files (implies -u)
+    -N, --[no-]intent-to-add
+                          record only the fact that the path will be added later
+    -A, --[no-]all        add changes from all tracked and untracked files
+    --[no-]ignore-removal ignore paths removed in the working tree (same as --no-all)
+    --[no-]refresh        don't add, only refresh the index
+    --[no-]ignore-errors  just skip files which cannot be added because of errors
+    --[no-]ignore-missing check if - even missing - files are ignored in dry run
+    --[no-]sparse         allow updating entries outside of the sparse-checkout cone
+    --[no-]chmod (+|-)x   override the executable bit of the listed files
+    --[no-]pathspec-from-file <file>
+                          read pathspec from file
+    --[no-]pathspec-file-nul
+                          with --pathspec-from-file, pathspec elements are separated with NUL character
+
+PS C:\Users\DELL\ENCHERES.SN> git add .
+warning: adding embedded git repository: backend
+hint: You've added another git repository inside your current repository.
+hint: Clones of the outer repository will not contain the contents of
+hint: the embedded repository and will not know how to obtain it.
+hint: If you meant to add a submodule, use:
+hint:
+hint:   git submodule add <url> backend
+hint:
+hint: If you added this path by mistake, you can remove it from the
+hint: index with:
+hint:
+hint:   git rm --cached backend
+hint:
+hint: See "git help submodule" for more information.
+hint: Disable this message with "git config advice.addEmbeddedRepo false"
+PS C:\Users\DELL\ENCHERES.SN> git commit -m "Premier commit - projet Laravel"
+[master (root-commit) ce90d83] Premier commit - projet Laravel
+ 1 file changed, 1 insertion(+)
+ create mode 160000 backend
+PS C:\Users\DELL\ENCHERES.SN> git remote add origin https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+PS C:\Users\DELL\ENCHERES.SN> git branch -M main
+PS C:\Users\DELL\ENCHERES.SN> git push -u origin main
+Username for 'https://github.com': laminediop10
+Password for 'https://laminediop10@github.com':
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/laminediop10/laravel-dashbord-encheres_sn.git/'
+PS C:\Users\DELL\ENCHERES.SN> git remote add origin https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+error: remote origin already exists.
+PS C:\Users\DELL\ENCHERES.SN> git branch -M main
+PS C:\Users\DELL\ENCHERES.SN> git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 2, done.
+Counting objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 213 bytes | 53.00 KiB/s, done.
+Total 2 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\DELL\ENCHERES.SN> git remote add origin https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+error: remote origin already exists.
+PS C:\Users\DELL\ENCHERES.SN> git branch -M main
+PS C:\Users\DELL\ENCHERES.SN> git push -u origin main
+branch 'main' set up to track 'origin/main'.
+Everything up-to-date
+PS C:\Users\DELL\ENCHERES.SN> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+  (commit or discard the untracked or modified content in submodules)
+        modified:   backend (modified content, untracked content)
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\DELL\ENCHERES.SN> git init
+Reinitialized existing Git repository in C:/Users/DELL/ENCHERES.SN/.git/
+PS C:\Users\DELL\ENCHERES.SN> git add .
+PS C:\Users\DELL\ENCHERES.SN> git commit -m "Premier commit - projet Laravel Dashboard Enchères"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+  (commit or discard the untracked or modified content in submodules)
+        modified:   backend (modified content, untracked content)
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\DELL\ENCHERES.SN> git add .
+PS C:\Users\DELL\ENCHERES.SN> git commit -m "Premier commit - projet Laravel Dashboard Enchères"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+  (commit or discard the untracked or modified content in submodules)
+        modified:   backend (modified content, untracked content)
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\DELL\ENCHERES.SN> git remote add origin https://github.com/TON_USER/laravel-dashbord-encheres_sn.git
+error: remote origin already exists.
+PS C:\Users\DELL\ENCHERES.SN> git branch -M main
+PS C:\Users\DELL\ENCHERES.SN> git push -u origin main
+branch 'main' set up to track 'origin/main'.
+Everything up-to-date
+PS C:\Users\DELL\ENCHERES.SN> cd .\backend\
+PS C:\Users\DELL\ENCHERES.SN\backend> git add
+Nothing specified, nothing added.
+hint: Maybe you wanted to say 'git add .'?
+hint: Disable this message with "git config advice.addEmptyPathspec false"
+PS C:\Users\DELL\ENCHERES.SN\backend> git init
+Reinitialized existing Git repository in C:/Users/DELL/ENCHERES.SN/backend/.git/
+PS C:\Users\DELL\ENCHERES.SN\backend> git remote add origin https://github.com/TON_USER/laravel-dashbord-encheres_sn.git
+error: remote origin already exists.
+PS C:\Users\DELL\ENCHERES.SN\backend> git branch -M main
+fatal: cannot rename the current branch while not on any
+PS C:\Users\DELL\ENCHERES.SN\backend> git push -u origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'github.com:laravel/laravel.git'
+PS C:\Users\DELL\ENCHERES.SN\backend> git init
+Reinitialized existing Git repository in C:/Users/DELL/ENCHERES.SN/backend/.git/
+PS C:\Users\DELL\ENCHERES.SN\backend> git add .                      # Ajoute tous les fichiers au suivi
+warning: in the working copy of 'package.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'resources/views/bids/user.blade.php', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'resources/views/items/index.blade.php', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'resources/views/items/show.blade.php', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'resources/views/layouts/sidebar.blade.php', CRLF will be replaced by LF the next time Git touches it
+PS C:\Users\DELL\ENCHERES.SN\backend> git commit -m "Initial commit"
+[detached HEAD 2867d1a4] Initial commit
+ 88 files changed, 15736 insertions(+), 71 deletions(-)
+ create mode 100644 app/Http/Controllers/Auth/AuthenticatedSessionController.php
+ create mode 100644 app/Http/Controllers/Auth/ConfirmablePasswordController.php
+ create mode 100644 app/Http/Controllers/Auth/EmailVerificationNotificationController.php
+ create mode 100644 app/Http/Controllers/Auth/EmailVerificationPromptController.php
+ create mode 100644 app/Http/Controllers/Auth/NewPasswordController.php
+ create mode 100644 app/Http/Controllers/Auth/PasswordController.php
+ create mode 100644 app/Http/Controllers/Auth/PasswordResetLinkController.php
+ create mode 100644 app/Http/Controllers/Auth/RegisteredUserController.php
+ create mode 100644 app/Http/Controllers/Auth/VerifyEmailController.php
+ create mode 100644 app/Http/Controllers/BidController.php
+ create mode 100644 app/Http/Controllers/DashboardController.php
+ create mode 100644 app/Http/Controllers/ItemController.php
+ create mode 100644 app/Http/Controllers/ProfileController.php
+ create mode 100644 app/Http/Requests/Auth/LoginRequest.php
+ create mode 100644 app/Http/Requests/ProfileUpdateRequest.php
+ create mode 100644 app/Models/Bid.php
+ create mode 100644 app/Models/Category.php
+ create mode 100644 app/Models/Item.php
+ create mode 100644 app/View/Components/AppLayout.php
+ create mode 100644 app/View/Components/GuestLayout.php
+ create mode 100644 backup.sql
+ create mode 100644 composer.lock
+ create mode 100644 database/migrations/2026_02_02_224413_add_role_to_users_table.php
+ create mode 100644 database/migrations/2026_02_02_235137_create_items_table.php
+ create mode 100644 database/migrations/2026_02_02_235815_create_bids_table.php
+ create mode 100644 database/migrations/2026_02_03_000046_create_categories_table.php
+ create mode 100644 database/migrations/2026_02_03_000153_create_transactions_table.php
+ create mode 100644 database/migrations/2026_02_04_161347_add_avatar_to_users_table.php
+ create mode 100644 database/seeders/AdminUserSeeder.php
+ create mode 100644 database/seeders/ItemSeeder.php
+ create mode 100644 package-lock.json
+ create mode 100644 postcss.config.js
+ create mode 100644 public/images/canape.jpg
+ create mode 100644 public/images/iphone.jpg
+ create mode 100644 public/images/toyota.jpg
+ create mode 100644 resources/views/auth/confirm-password.blade.php
+ create mode 100644 resources/views/auth/forgot-password.blade.php
+ create mode 100644 resources/views/auth/login.blade.php
+ create mode 100644 resources/views/auth/register.blade.php
+ create mode 100644 resources/views/auth/reset-password.blade.php
+ create mode 100644 resources/views/auth/verify-email.blade.php
+ create mode 100644 resources/views/bids/user.blade.php
+ create mode 100644 resources/views/components/application-logo.blade.php
+ create mode 100644 resources/views/components/auth-session-status.blade.php
+ create mode 100644 resources/views/components/danger-button.blade.php
+ create mode 100644 resources/views/components/dropdown-link.blade.php
+ create mode 100644 resources/views/components/dropdown.blade.php
+ create mode 100644 resources/views/components/input-error.blade.php
+ create mode 100644 resources/views/components/input-label.blade.php
+ create mode 100644 resources/views/components/modal.blade.php
+ create mode 100644 resources/views/components/nav-link.blade.php
+ create mode 100644 resources/views/components/primary-button.blade.php
+ create mode 100644 resources/views/components/responsive-nav-link.blade.php
+ create mode 100644 resources/views/components/secondary-button.blade.php
+ create mode 100644 resources/views/components/text-input.blade.php
+ create mode 100644 resources/views/dashboard.blade.php
+ create mode 100644 resources/views/items/index.blade.php
+ create mode 100644 resources/views/items/show.blade.php
+ create mode 100644 resources/views/layouts/app.blade.php
+ create mode 100644 resources/views/layouts/guest.blade.php
+ create mode 100644 resources/views/layouts/navigation.blade.php
+ create mode 100644 resources/views/layouts/sidebar.blade.php
+ create mode 100644 resources/views/profile/edit.blade.php
+ create mode 100644 resources/views/profile/partials/delete-user-form.blade.php
+ create mode 100644 resources/views/profile/partials/update-password-form.blade.php
+ create mode 100644 resources/views/profile/partials/update-profile-information-form.blade.php
+ create mode 100644 routes/auth.php
+ create mode 100644 tailwind.config.js
+ create mode 100644 tests/Feature/Auth/AuthenticationTest.php
+ create mode 100644 tests/Feature/Auth/EmailVerificationTest.php
+ create mode 100644 tests/Feature/Auth/PasswordConfirmationTest.php
+ create mode 100644 tests/Feature/Auth/PasswordResetTest.php
+ create mode 100644 tests/Feature/Auth/PasswordUpdateTest.php
+ create mode 100644 tests/Feature/Auth/RegistrationTest.php
+ create mode 100644 tests/Feature/ProfileTest.php
+ create mode 100644 tests/Pest.php
+PS C:\Users\DELL\ENCHERES.SN\backend> git remote add origin https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+error: remote origin already exists.
+PS C:\Users\DELL\ENCHERES.SN\backend> git branch -M main
+fatal: cannot rename the current branch while not on any
+PS C:\Users\DELL\ENCHERES.SN\backend> git push -u origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'github.com:laravel/laravel.git'
+PS C:\Users\DELL\ENCHERES.SN\backend> git branch -M main
+fatal: cannot rename the current branch while not on any
+PS C:\Users\DELL\ENCHERES.SN\backend> git branch -M main
+fatal: cannot rename the current branch while not on any
+PS C:\Users\DELL\ENCHERES.SN\backend> git add .
+PS C:\Users\DELL\ENCHERES.SN\backend> git commit -m "Initial commit"
+HEAD detached from v12.11.2
+nothing to commit, working tree clean
+PS C:\Users\DELL\ENCHERES.SN\backend> git branch -M main
+fatal: cannot rename the current branch while not on any
+PS C:\Users\DELL\ENCHERES.SN\backend> git add .                      # Ajoute tous les fichiers au suivi
+PS C:\Users\DELL\ENCHERES.SN\backend> git branch -M main
+fatal: cannot rename the current branch while not on any
+PS C:\Users\DELL\ENCHERES.SN\backend> git remote add origin https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+error: remote origin already exists.
+PS C:\Users\DELL\ENCHERES.SN\backend> git push -u origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'github.com:laravel/laravel.git'
+PS C:\Users\DELL\ENCHERES.SN\backend> git checkout -b main
+Switched to a new branch 'main'
+PS C:\Users\DELL\ENCHERES.SN\backend> git add .
+PS C:\Users\DELL\ENCHERES.SN\backend> git commit -m "Initial commit"
+On branch main
+nothing to commit, working tree clean
+PS C:\Users\DELL\ENCHERES.SN\backend> git remote remove origin
+PS C:\Users\DELL\ENCHERES.SN\backend> git remote add origin https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+PS C:\Users\DELL\ENCHERES.SN\backend> git push -u origin main
+To https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+ ! [rejected]          main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/laminediop10/laravel-dashbord-encheres_sn.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\DELL\ENCHERES.SN\backend> git push --force origin main
+Enumerating objects: 35135, done.
+Counting objects: 100% (35135/35135), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (13538/13538), done.
+Writing objects: 100% (35135/35135), 10.83 MiB | 201.00 KiB/s, done.
+Total 35135 (delta 20768), reused 34990 (delta 20723), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (20768/20768), done.
+To https://github.com/laminediop10/laravel-dashbord-encheres_sn.git
+ + f5abc222...2867d1a4 main -> main (forced update)
+PS C:\Users\DELL\ENCHERES.SN\backend>
